@@ -1,32 +1,74 @@
-# Tejassree R R – Frontend Developer Portfolio
+# Personal Developer Portfolio Website
 
-## Project files
-- `index.html` – page content and semantic HTML structure.
-- `style.css` – responsive styling, Flexbox and CSS Grid layouts.
+Welcome to my personal developer portfolio! This project showcases my profile, technical skills, projects, internship experience, and contact information through a clean and responsive website.
 
-## Run locally in VS Code
-1. Extract the ZIP file.
-2. Open the `tejassree-portfolio` folder in Visual Studio Code.
-3. Open `index.html` in a browser, or install the **Live Server** extension.
-4. If using Live Server, right-click `index.html` and select **Open with Live Server**.
-5. Edit `index.html` for text and links; edit `style.css` for colours, spacing and layout.
+## About the Project
 
-No npm install or build command is required.
+A simple, modern, and responsive portfolio website developed to present my frontend development skills and professional background. The website features a clean, image-free layout and user-friendly navigation.
 
-## Publish using GitHub Pages
-1. Create a public repository on GitHub named `tejassree-portfolio`.
-2. Upload `index.html` and `style.css` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose branch `main` and folder `/(root)`, then save.
-6. After publishing, the site URL will usually be:
-   `https://YOUR-GITHUB-USERNAME.github.io/tejassree-portfolio/`
+## Technologies Used
 
-## Before submitting
-- Open the live website and test the navigation and all project/social links.
-- Check the page at phone, tablet and desktop widths (about 360px, 768px and 1280px).
-- Submit your public GitHub repository URL as **Link to your work**.
-- Submit your published website URL as **Live demo link**.
+- HTML5
+- CSS3
+- CSS Flexbox
+- CSS Grid
+- Responsive Web Design
 
-## Suggested submission note
-I built a responsive personal portfolio using semantic HTML5 and CSS3. I used Flexbox for navigation and CSS Grid for skills and project cards, with a mobile breakpoint to make the layout easy to use on smaller screens.
+## Features
+
+- Professional introduction
+- About Me section
+- Technical Skills section
+- Projects showcase
+- Internship experience
+- Contact information
+- Responsive design for desktop, tablet, and mobile
+- Clean and simple navigation
+- Image-free user interface
+
+## Project Structure
+
+```text
+tejassree-portfolio/
+│
+├── index.html
+├── style.css
+└── README.md
+```
+
+## How to Run the Project
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/Tejassreee/PORTFOLIO.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html`.
+4. Right-click and select **Open with Live Server**.
+5. View the portfolio in your default browser.
+
+## Live Demo
+
+Add your deployed portfolio website link here.
+
+## GitHub Repository
+
+[View Source Code](https://github.com/Tejassreee/PORTFOLIO)
+
+## Author
+
+**Tejassree R R**
+
+- GitHub: [Tejassreee](https://github.com/Tejassreee)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/tej-sree-427900459/)
+- Email: [tejsree2004@gmail.com](mailto:tejsree2004@gmail.com)
+
+## Project Objective
+
+To create a professional online portfolio that highlights my frontend development knowledge, technical abilities, projects, and practical experience while providing an easy way to connect with me.
+
+---
+
+**Thank you for visiting my portfolio!**
